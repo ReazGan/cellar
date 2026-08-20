@@ -1,0 +1,21 @@
+[project]
+name = "cellar"
+version = "0.1.0"
+description = "Local encrypted secrets/notes vault CLI."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "click>=8.1",
+    "rich>=13.7",
+    "cryptography>=42.0",
+]
+
+[project.scripts]
+cellar = "cellar.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["cellar*"]
